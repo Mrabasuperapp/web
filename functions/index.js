@@ -773,10 +773,7 @@ exports.adsTxt = {
     onRequest: (request, response) => {
         response.setHeader('Content-Type', 'text/plain');
         response.setHeader('Cache-Control', 'public, max-age=86400');
-        response.send(`# ads.txt for ${APP_FULL_NAME}
-# Contact: ads@fahamutech.com
-# Currently no advertising partners
-`);
+        response.send('google.com, pub-5314966814665962, DIRECT, f08c47fec0942fa0\n');
     }
 };
 
@@ -789,9 +786,6 @@ exports.appAdsTxt = {
     onRequest: (request, response) => {
         response.setHeader('Content-Type', 'text/plain');
         response.setHeader('Cache-Control', 'public, max-age=86400');
-        response.send(`# app-ads.txt for ${APP_FULL_NAME}
-# Contact: ads@fahamutech.com
-# Currently no advertising partners
-`);
+        response.send('google.com, pub-5314966814665962, DIRECT, f08c47fec0942fa0\n');
     }
 };
